@@ -7,7 +7,7 @@ cask "portvolt" do
   desc "Native macOS menu bar utility for local dev ports, Docker containers, and crash logs"
   homepage "https://portvolt.syrens.dev/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "PortVolt.app"
 
